@@ -12,6 +12,11 @@ class Tree{
         left = NULL;
         right = NULL;
     }
+
+    ~Node() {
+        delete left;
+        delete right;
+    }  
 };
 
 Tree* buildTree(Tree* root){

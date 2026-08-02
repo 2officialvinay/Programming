@@ -12,6 +12,11 @@ public:
         left = NULL;
         right = NULL;
     }
+
+    ~Node() {
+        delete left;
+        delete right;
+    }
 };
 
 Node* buildTree(Node* root){
